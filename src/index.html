@@ -5,7 +5,7 @@
     </head>
     <body>
         <div id="app">
-            <counter :counter="counter"></counter>
+            <clicker @clicked="counter++" :auto="true"></clicker>
             <clicker @clicked="counter++"></clicker>
             <upgrade 
             v-for="(up,key) in upgrades"
